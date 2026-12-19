@@ -1,17 +1,17 @@
-# 자격루 / Water Clock
+# Shishi-odoshi
 
 Willy Ko · CS331 · Off the Clock
 
 [Open the clock](https://willyko1.github.io/spin-cycle/)
 
-I wanted to see what happens if you treat a minute as something you can collect. One drop falls each second. The water lifts a float until it releases a ball into the minutes box. The sixtieth ball triggers the hours box, and the process starts over.
+A Japanese garden shishi-odoshi fills with water, tips, and knocks against a stone as it swings back. I wondered if you could count those knocks to tell time.
 
-The idea comes from Jagyeongnu, the self-striking water clock Jang Yeong-sil and his collaborators built in 1434 under King Sejong. Their clock used rising water and floating rods to release balls that triggered time signals. The three boxes and 24-hour reading are a modern interpretation.
+The smallest scoop tips once per second. Sixty pours tip the middle scoop, and sixty of those tip the largest one. The last scoop empties every hour. A separate hand moves one position on the dial so you can still read the hour when the water is gone.
 
-The boxes read hours, minutes and seconds from left to right in local time. “Watch the hour change” shows the last five seconds before the next hour, then returns to live time. The console logs the current minute at startup and when the actual minute changes.
+Turn on sound to hear the three pitches. Press **Watch the hour turn** to see the cascade around the next hour. After eight seconds, the clock goes back to local time. Press the same button again to leave the preview early.
 
-Open index.html in a browser. The project includes p5.js 1.11.11 from the course template.
+The animation uses the device clock so it stays in sync even if you close the tab. The water levels represent fractions of a cycle. The scoop sizes are illustrative. Their actual timing ratio is 1:60:3600. The minute prints to the console at startup and whenever the live minute changes.
 
-- [Jagyeongnu, Encyclopedia of Korean Culture](https://encykorea.aks.ac.kr/Article/E0047854)
-- [Water clock mechanism, National Institute of Korean History](https://contents.history.go.kr/data/pdf/eh/eh_n0400_0010.pdf#page=4)
-- [p5.js source and license](https://github.com/processing/p5.js/tree/v1.11.11)
+Open index.html locally, with bamboo.js and p5.min.js in the same directory.
+
+[Shishi-odoshi at Shisen-do Temple, Kyoto](https://kyoto.travel/en/destinations/shisendo-temple/) · [p5.js 1.11.11 source and license](https://github.com/processing/p5.js/tree/v1.11.11)
