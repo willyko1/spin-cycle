@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#201a3d">
+  <title>Spin Cycle • Willy Ko</title>
+  <style>
+    * { box-sizing:border-box }
+    body { margin:0; overflow:hidden; background:#201a3d; color:white }
+    main { width:100vw; height:100vh; height:100dvh; display:grid; place-items:center }
+    canvas { image-rendering:pixelated; touch-action:manipulation; display:block }
+    time { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+  </style>
+  <script src="p5.min.js"></script>
+  <script src="sketch.js"></script>
+</head>
+<body>
+  <main aria-label="Spin Cycle, a laundromat clock. The water in each washer rises as its cycle progresses. Tap a washer or press 1, 2 or 3 to add bubbles. Tap the cat to wake it.">
+    <time id="time"></time>
+  </main>
+</body>
+</html>
