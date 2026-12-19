@@ -2,16 +2,14 @@
 
 Willy Ko · CS331 · Off the Clock
 
-[Open the clock](https://willyko1.github.io/spin-cycle/)
+[Open the tipping bamboo water clock](https://willyko1.github.io/spin-cycle/)
 
-A Japanese garden shishi-odoshi fills with water, tips, and knocks against a stone as it swings back. I wondered if you could count those knocks to tell time.
+A drop falls every second. When the upper bamboo tube collects 60 drops, it tips and pours into the lower tube. After 60 pours, the lower tube empties and the hour hand advances. The dial keeps the hour visible while the tubes refill.
 
-The smallest scoop tips once per second. Sixty pours tip the middle scoop, and sixty of those tip the largest one. The last scoop empties every hour. A separate hand moves one position on the dial so you can still read the hour when the water is gone.
+I borrowed the idea from a Japanese garden shishi-odoshi. The sound comes from the back of the bamboo knocking against a stone as it returns. Turn on sound to hear a higher knock for the minute and a lower one for the hour. The drops are silent.
 
-Turn on sound to hear the three pitches. Press **Watch the hour turn** to see the cascade around the next hour. After eight seconds, the clock goes back to local time. Press the same button again to leave the preview early.
+**Watch the hour turn** previews the last four seconds of this hour and the first four seconds of the next. Press the same button to leave the preview early.
 
-The animation uses the device clock so it stays in sync even if you close the tab. The water levels represent fractions of a cycle. The scoop sizes are illustrative. Their actual timing ratio is 1:60:3600. The minute prints to the console at startup and whenever the live minute changes.
-
-Open index.html locally, with bamboo.js and p5.min.js in the same directory.
+Open index.html with tipping.js and p5.min.js in the same directory. The p5.js sketch reads the device clock and prints the local minute on startup and whenever it changes. The tube sizes are illustrative. The fill levels show the fraction of the current minute and hour.
 
 [Shishi-odoshi at Shisen-do Temple, Kyoto](https://kyoto.travel/en/destinations/shisendo-temple/) · [p5.js 1.11.11 source and license](https://github.com/processing/p5.js/tree/v1.11.11)

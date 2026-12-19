@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shishi-odoshi · A tipping water clock</title>
+  <title>Shishi-odoshi · A tipping bamboo water clock</title>
   <style>
     body { margin: 0; font-family: Arial, sans-serif; color: #151515; }
     main { position: relative; width: min(98vw, 119vh, 960px); margin: 2vh auto 0; }
     canvas { display: block; width: 100% !important; height: auto !important; }
-    header { position: absolute; top: 6%; left: 53%; }
+    header { position: absolute; top: 6%; left: 56%; }
     h1 { font-size: clamp(20px, 3vw, 30px); margin: 0 0 6px; font-weight: normal; }
     p { margin: 0 0 15px; font-size: 16px; }
     button { padding: 4px 8px; cursor: pointer; margin: 0 4px 5px 0; font-size: 14px; }
     #demo { min-width: 152px; }
-    @media (max-width: 690px) and (orientation: portrait) {
+    @media (max-width: 760px) and (orientation: portrait) {
       main { margin-top: 5vh; width: 100%; }
       header { position: static; text-align: center; margin-bottom: 2vh; }
       h1 { font-size: 25px; }
@@ -26,13 +26,13 @@
     }
   </style>
   <script src="p5.min.js"></script>
-  <script src="bamboo.js"></script>
+  <script src="tipping.js"></script>
 </head>
 <body>
   <main>
     <header>
       <h1>Shishi-odoshi</h1>
-      <p>A tipping water clock</p>
+      <p>A tipping bamboo water clock</p>
       <button id="demo">Watch the hour turn</button>
       <button id="sound" aria-pressed="false">Sound off</button>
     </header>
