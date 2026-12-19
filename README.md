@@ -1,17 +1,17 @@
-# Spin Cycle
+# 자격루 / Water Clock
 
-Willy Ko · CS331 Data Visualization · Assignment 1, Off the Clock
+Willy Ko · CS331 · Off the Clock
 
-A laundromat where the wash never finishes. Each washer keeps its own time. Mint counts hours on a 12-hour cycle, pink counts minutes, and yellow counts seconds. The water rises through each cycle. When the seconds drum empties, the minutes drum gains a little water. At noon and midnight all three drain together.
+[Open the clock](https://willyko1.github.io/spin-cycle/)
 
-Open **index.html** in a browser. The clock uses your device’s local time and works offline. Tap a machine or press 1, 2, or 3 for extra suds. Tap the cat or press C to wake it up.
+I wanted to see what happens if you treat a minute as something you can collect. One drop falls each second. The water lifts a float until it releases a ball into the minutes box. The sixtieth ball triggers the hours box, and the process starts over.
 
-The display uses p5.js hour(), minute(), and second(). The sketch maps each cycle to a water height and dial angle. It prints the minute on startup and once each time the minute changes. The skyline follows the hour. The scene rearranges itself on portrait screens and respects reduced motion.
+The idea comes from Jagyeongnu, the self-striking water clock Jang Yeong-sil and his collaborators built in 1434 under King Sejong. Their clock used rising water and floating rods to release balls that triggered time signals. The three boxes and 24-hour reading are a modern interpretation.
 
-## Files
+The boxes read hours, minutes and seconds from left to right in local time. “Watch the hour change” shows the last five seconds before the next hour, then returns to live time. The console logs the current minute at startup and when the actual minute changes.
 
-- index.html sets up the page.
-- sketch.js draws the scene, runs the clock, and handles interaction.
-- p5.min.js is p5.js 1.11.11 from the course template. See [p5.js](https://github.com/processing/p5.js/tree/v1.11.11) for source and license.
+Open index.html in a browser. The project includes p5.js 1.11.11 from the course template.
 
-The artwork and lettering are drawn in code. No external images, fonts, or network requests are needed.
+- [Jagyeongnu, Encyclopedia of Korean Culture](https://encykorea.aks.ac.kr/Article/E0047854)
+- [Water clock mechanism, National Institute of Korean History](https://contents.history.go.kr/data/pdf/eh/eh_n0400_0010.pdf#page=4)
+- [p5.js source and license](https://github.com/processing/p5.js/tree/v1.11.11)
